@@ -18,6 +18,8 @@ A simple and modern **Counter Application** built with **Next.js (App Router)** 
 
 ---
 
+
+
 ## Tech Stack
 
 - **Next.js (App Router)**
